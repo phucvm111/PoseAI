@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "147640420615",
+    "project_id": "pose-ai-fpt",
+    "storage_bucket": "pose-ai-fpt.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:147640420615:android:62e92ab5b1d4ad7385dda2",
+        "android_client_info": {
+          "package_name": "com.example.pose_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3yxt8j20H0CPsR97I21G7c60MH-TUFwI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
